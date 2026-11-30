@@ -1,0 +1,27 @@
+{
+  "name": "power-music",
+  "version": "1.1.1",
+  "description": "POWER MUSIC \u2014 YouTube-only Discord music system",
+  "type": "module",
+  "private": true,
+  "author": "Power Development",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "discord.js": "14.27.0",
+    "dotenv": "18.0.8",
+    "pino": "10.4.0",
+    "power-lavalink": "0.1.1"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.0"
+  },
+  "main": "src/index.js"
+}
